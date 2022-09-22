@@ -19,3 +19,19 @@ Exports selected tags as seperate png strips.
 | Only Selected Layer | Exports only selected layer as a strip    |
 | Folder Name         | Parent folder of png strips to be grouped |
 | Project Directory   | Root folder for exporting stripts         |
+
+### Layer Status
+![Layer Status Screenshot](.github/Screenshots/layer-status.png)
+
+Flags layers with colors for complete, wip and not started statuses
+
+**Usage**
+- Under menu `Layer > Set Layer Status`
+- With shortcut `CTRL` + `Shift` + `S`
+
+| Status      | Description           |
+| ----------- | --------------------- |
+| Default     | Default UI background |
+| Complete    | Green background      |
+| In Progress | Blue background       |
+| Not Started | Red background        |
