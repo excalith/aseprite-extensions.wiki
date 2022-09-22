@@ -8,3 +8,6 @@ That being said, you can;
 * Create questions as issues with **question** label
 * Create issues for feature requests and issues
 * Create pull requests for any fixes / additions
+
+## License
+This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
