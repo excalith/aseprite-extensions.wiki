@@ -6,7 +6,7 @@ Exports selected tags as separate png strips.
 **Features**
 - Saves your previous settings (including project folder) so next time you launch the extension, your settings will be there
 - Ability to export whole visible layers or an individual layer recursively toggling layer visibilities
-- While menu is open you can rapidly export different layers by selecting (Only Selected Layer mode)
+- While menu is open you can rapidly export different layers by selecting (`Only Selected Layer` mode)
 
 **Usage**
 - Under menu `File > Export Tags`
