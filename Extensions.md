@@ -1,12 +1,12 @@
 ## Export Tags
 ![Export Tags Screenshot](https://raw.githubusercontent.com/excalith/aseprite-extensions/main/.github/Screenshots/export-tags.png)
 
-Exports selected tags as seperate png strips.
+Exports selected tags as separate png strips.
 
 **Features**
-- Saves your previous input so next time you launch it will be there
-- Ability to export only selected layer while recursively toggling other layer visibilities
-- While menu is open you can rapidly export different layers by selecting them
+- Saves your previous settings (including project folder) so next time you launch the extension, your settings will be there
+- Ability to export whole visible layers or an individual layer recursively toggling layer visibilities
+- While menu is open you can rapidly export different layers by selecting (Only Selected Layer mode)
 
 **Usage**
 - Under menu `File > Export Tags`
