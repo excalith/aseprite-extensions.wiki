@@ -1,5 +1,5 @@
 ### Export Tags
-![Export Tags Screenshot](.github/Screenshots/export-tags.png)
+![Export Tags Screenshot](https://raw.githubusercontent.com/excalith/aseprite-extensions/main/.github/Screenshots/export-tags.png)
 
 Exports selected tags as seperate png strips.
 
@@ -21,7 +21,7 @@ Exports selected tags as seperate png strips.
 | Project Directory   | Root folder for exporting stripts         |
 
 ### Layer Status
-![Layer Status Screenshot](.github/Screenshots/layer-status.png)
+![Layer Status Screenshot](https://raw.githubusercontent.com/excalith/aseprite-extensions/main/.github/Screenshots/layer-status.png)
 
 Flags layers with colors for complete, wip and not started statuses
 
