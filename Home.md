@@ -10,4 +10,4 @@ That being said, you can;
 * Create pull requests for any fixes / additions
 
 ## License
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+This project is licensed under the MIT License - see the [LICENSE.md](https://github.com/excalith/aseprite-extensions/blob/main/LICENSE.md) file for details.
