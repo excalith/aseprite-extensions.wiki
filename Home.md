@@ -1,4 +1,5 @@
-Welcome to Aseprite Extensions
+## What Is Aseprite Extensions
+[Aseprite](https://www.aseprite.org) is an advanced pixel art software for creating pixel art animations. For further functionality, Aseprite allows us to create extensions to maximize productivity. In this repository, you will find my extensions to use it with our pipeline.
 
 ## How To Contribute
 Please feel free to contribute any way you can. Just keep in mind that you should pay attention to [CONTRIBUTE.md](.github/CONTRIBUTING.md) before contributing.
