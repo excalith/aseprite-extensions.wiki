@@ -25,6 +25,10 @@ Exports selected tags as seperate png strips.
 
 Flags layers with colors for complete, wip and not started statuses
 
+**Features**
+- Helps you identify layer progression in a breeze
+- You can rapidly change the status of layers without closing dialog
+
 **Usage**
 - Under menu `Layer > Set Layer Status`
 - With shortcut `CTRL` + `Shift` + `S`
