@@ -23,7 +23,7 @@ Exports selected tags as separate png strips.
 ## Layer Status
 ![Layer Status Screenshot](https://raw.githubusercontent.com/excalith/aseprite-extensions/main/.github/Screenshots/layer-status.png)
 
-Flags layers with colors for `Complete`, `In Progress` and `Not Started` statuses
+Flags layers with colors for `Complete`, `In Progress` and `Not Started` statuses for identifying work load easily
 
 **Features**
 - Helps you identify layer progression in a breeze
