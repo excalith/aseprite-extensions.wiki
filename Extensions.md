@@ -5,7 +5,7 @@ Exports selected tags as seperate png strips.
 
 **Features**
 - Saves your previous input so next time you launch it will be there
-- Ability to export only selected layer while hiding and restoring the rest of the layer visibility
+- Ability to export only selected layer while recursively toggling other layer visibilities
 - While menu is open you can rapidly export different layers by selecting them
 
 **Usage**
