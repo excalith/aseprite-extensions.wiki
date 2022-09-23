@@ -5,4 +5,4 @@
 4. Double-click the file or launch `Preferences > Extensions > Add Extension` and install the extension
 
 ### Download
-Will be implemented later where you can download the extension directly thanks to GitHub workflows.
+You can download extensions from [Itch.io](https://excalith.itch.io/) page. Individual download links are in the [Extensions](https://github.com/excalith/aseprite-extensions/wiki/Extensions) page.
