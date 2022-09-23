@@ -2,6 +2,7 @@
 ![Export Tags Screenshot](https://raw.githubusercontent.com/excalith/aseprite-extensions/main/.github/Screenshots/export-tags.png)
 
 Exports selected tags as separate png strips.
+<a class="button" target="_blank" href="https://excalith.itch.io/aseprite-export-tags">Download on <strong>itch.io</strong></a>
 
 **Features**
 - Saves your previous settings (including project folder) so next time you launch the extension, your settings will be there
@@ -24,6 +25,7 @@ Exports selected tags as separate png strips.
 ![Layer Status Screenshot](https://raw.githubusercontent.com/excalith/aseprite-extensions/main/.github/Screenshots/layer-status.png)
 
 Flags layers with colors for `Complete`, `In Progress` and `Not Started` statuses for identifying work load easily
+<a class="button" target="_blank" href="https://excalith.itch.io/aseprite-layer-status">Download on <strong>itch.io</strong></a>
 
 **Features**
 - Helps you identify layer progression in a breeze
